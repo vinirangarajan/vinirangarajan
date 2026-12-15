@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=2F81F7&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Vinivarshini+Rangarajan+Gomathi+%F0%9F%91%8B;Student+%7C+Developer+%7C+AI%2FML+Enthusiast;Building+useful+things+with+code" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=2F81F7&center=true&vCenter=true&width=900&height=60&lines=Hi%2C+I'm+Vinivarshini+Rangarajan+Gomathi;Developer+%7C+AI%2FML+Enthusiast;Building+useful+things+with+code" alt="Typing SVG" />
 
 ![Profile Views](https://komarev.com/ghpvc/?username=vinirangarajan&color=2F81F7&style=flat-square)
 [![GitHub followers](https://img.shields.io/github/followers/vinirangarajan?style=flat-square&logo=github)](https://github.com/vinirangarajan)
@@ -11,7 +11,7 @@
 
 ## 👩‍💻 About Me
 
-- 🎓 Student building real-world technical projects
+- 🛠️ Building real-world technical projects
 - 🤖 Interested in **AI/ML**, **Deep Learning** and **Prompt Engineering**
 - 🌱 Sharpening my **C programming** fundamentals
 - 💬 Ask me about: C, Java, Python, React, MongoDB, AI/ML
@@ -57,4 +57,3 @@
 ⭐ Thanks for visiting!
 
 </div>
-
